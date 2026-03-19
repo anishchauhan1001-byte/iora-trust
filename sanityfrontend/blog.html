@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Inkwell Blog — Read our latest articles on design, technology, creativity, and travel.">
+    <title>Blog — Inkwell</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✦</span> Inkwell
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#newsletter">Subscribe</a></li>
+            </ul>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <header class="blog-header" id="blog-header">
+        <div class="container">
+            <span class="section-tag">Our Blog</span>
+            <h1 class="blog-page-title">All Stories</h1>
+            <p class="blog-page-subtitle">Dive into our collection of articles, essays, and creative musings.</p>
+
+            <!-- Category Filter -->
+            <div class="category-filter" id="category-filter">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="technology">Technology</button>
+                <button class="filter-btn" data-category="design">Design</button>
+                <button class="filter-btn" data-category="creativity">Creativity</button>
+                <button class="filter-btn" data-category="travel">Travel</button>
+                <button class="filter-btn" data-category="lifestyle">Lifestyle</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Blog Posts -->
+    <section class="blog-posts" id="blog-posts">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contentful</span>
+                <h2 class="section-title">Latest from Contentful</h2>
+            </div>
+            <div class="blog-grid" id="supabase-posts-grid"></div>
+
+            <div class="section-header">
+                <span class="section-tag">Static Demo</span>
+                <h2 class="section-title">Current Local Cards</h2>
+            </div>
+            <div class="blog-grid">
+
+                <article class="blog-card" data-category="creativity" id="blog-1">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&q=80"
+                            alt="Person writing at a cozy desk with coffee">
+                        <span class="post-category">Creativity</span>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="post-meta">
+                            <span>March 15, 2026</span>
+                            <span>·</span>
+                            <span>8 min read</span>
+                        </div>
+                        <h2 class="blog-card-title">The Art of Slow Living in a Fast-Paced Digital World</h2>
+                        <p class="blog-card-excerpt">In an era of constant notifications and infinite scrolling,
+                            discover how embracing slowness can unlock deeper creativity, richer relationships, and a
+                            more intentional life.</p>
+                        <div class="blog-card-footer">
+                            <div class="author">
+                                <div class="author-avatar">A</div>
+                                <span class="author-name">Aria Chen</span>
+                            </div>
+                            <a href="#" class="read-more">Read <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="technology" id="blog-2">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80"
+                            alt="Laptop with code on screen">
+                        <span class="post-category">Technology</span>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="post-meta">
+                            <span>March 12, 2026</span>
+                            <span>·</span>
+                            <span>5 min read</span>
+                        </div>
+                        <h2 class="blog-card-title">Building Beautiful Interfaces with Modern CSS</h2>
+                        <p class="blog-card-excerpt">Explore the latest CSS features that are transforming how we build
+                            for the web — from container queries to scroll-driven animations.</p>
+                        <div class="blog-card-footer">
+                            <div class="author">
+                                <div class="author-avatar">M</div>
+                                <span class="author-name">Marcus Lee</span>
+                            </div>
+                            <a href="#" class="read-more">Read <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="travel" id="blog-3">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80"
+                            alt="Mountain landscape at sunrise">
+                        <span class="post-category">Travel</span>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="post-meta">
+                            <span>March 10, 2026</span>
+                            <span>·</span>
+                            <span>6 min read</span>
+                        </div>
+                        <h2 class="blog-card-title">Finding Inspiration in Remote Mountain Villages</h2>
+                        <p class="blog-card-excerpt">Sometimes the best ideas come from the most unexpected places. A
+                            journey through the untouched villages of the Himalayas.</p>
+                        <div class="blog-card-footer">
+                            <div class="author">
+                                <div class="author-avatar">S</div>
+                                <span class="author-name">Sofia Ramirez</span>
+                            </div>
+                            <a href="#" class="read-more">Read <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="design" id="blog-4">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&q=80"
+                            alt="Colorful paint palette">
+                        <span class="post-category">Design</span>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="post-meta">
+                            <span>March 8, 2026</span>
+                            <span>·</span>
+                            <span>4 min read</span>
+                        </div>
+                        <h2 class="blog-card-title">Color Theory: A Designer's Secret Weapon</h2>
+                        <p class="blog-card-excerpt">Understanding color psychology can elevate your designs from good
+                            to unforgettable. Learn the principles that top designers swear by.</p>
+                        <div class="blog-card-footer">
+                            <div class="author">
+                                <div class="author-avatar">A</div>
+                                <span class="author-name">Aria Chen</span>
+                            </div>
+                            <a href="#" class="read-more">Read <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="lifestyle" id="blog-5">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=600&q=80"
+                            alt="Meditation in nature">
+                        <span class="post-category">Lifestyle</span>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="post-meta">
+                            <span>March 5, 2026</span>
+                            <span>·</span>
+                            <span>7 min read</span>
+                        </div>
+                        <h2 class="blog-card-title">Morning Rituals of the World's Most Creative Minds</h2>
+                        <p class="blog-card-excerpt">From Beethoven's coffee counting to Maya Angelou's hotel rooms —
+                            how creative geniuses structure their mornings to unlock peak performance.</p>
+                        <div class="blog-card-footer">
+                            <div class="author">
+                                <div class="author-avatar">M</div>
+                                <span class="author-name">Marcus Lee</span>
+                            </div>
+                            <a href="#" class="read-more">Read <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="technology" id="blog-6">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80"
+                            alt="AI visualization">
+                        <span class="post-category">Technology</span>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="post-meta">
+                            <span>March 2, 2026</span>
+                            <span>·</span>
+                            <span>10 min read</span>
+                        </div>
+                        <h2 class="blog-card-title">The Human Side of Artificial Intelligence</h2>
+                        <p class="blog-card-excerpt">AI isn't just about algorithms and data. It's reshaping how we
+                            think, create, and connect. A deep dive into what this means for all of us.</p>
+                        <div class="blog-card-footer">
+                            <div class="author">
+                                <div class="author-avatar">S</div>
+                                <span class="author-name">Sofia Ramirez</span>
+                            </div>
+                            <a href="#" class="read-more">Read <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo"><span class="logo-icon">✦</span> Inkwell</a>
+                    <p class="footer-tagline">Stories that inspire, inform, and ignite curiosity.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                        <a href="#" class="social-link" aria-label="Instagram">◎</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#newsletter">Subscribe</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="blog.html">Technology</a></li>
+                        <li><a href="blog.html">Design</a></li>
+                        <li><a href="blog.html">Creativity</a></li>
+                        <li><a href="blog.html">Travel</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Inkwell. Crafted with care.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
+

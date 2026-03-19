@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inkwell — A modern blog exploring ideas in design, technology, and creative living.">
+  <title>Inkwell — Creative Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✦</span> Inkwell
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#newsletter">Subscribe</a></li>
+      </ul>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-content">
+      <span class="hero-badge">✦ Welcome to Inkwell</span>
+      <h1 class="hero-title">Where <em>Ideas</em> Come<br>to Life</h1>
+      <p class="hero-subtitle">Exploring the intersection of design, technology, and creative living. Stories that inspire, inform, and ignite curiosity.</p>
+      <div class="hero-actions">
+        <a href="blog.html" class="btn btn-primary">Read the Blog</a>
+        <a href="#featured" class="btn btn-outline">Featured Stories</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-count="120">0</span>+
+          <span class="stat-label">Articles</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="45">0</span>K
+          <span class="stat-label">Readers</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="12">0</span>
+          <span class="stat-label">Categories</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Featured Post -->
+  <section class="featured" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Featured</span>
+        <h2 class="section-title">Editor's Pick</h2>
+      </div>
+      <article class="featured-card" id="featured-card">
+        <div class="featured-image">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&q=80" alt="Person writing at a cozy desk with coffee">
+          <span class="featured-category">Creativity</span>
+        </div>
+        <div class="featured-body">
+          <div class="featured-meta">
+            <span class="meta-date">March 15, 2026</span>
+            <span class="meta-dot">·</span>
+            <span class="meta-read">8 min read</span>
+          </div>
+          <h3 class="featured-title">The Art of Slow Living in a Fast-Paced Digital World</h3>
+          <p class="featured-excerpt">In an era of constant notifications and infinite scrolling, discover how embracing slowness can unlock deeper creativity, richer relationships, and a more intentional life. This guide explores practical strategies for finding balance.</p>
+          <a href="blog.html" class="read-more">
+            Read Full Article <span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Recent Posts Grid -->
+  <section class="posts-grid" id="posts-grid">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Latest</span>
+        <h2 class="section-title">Recent Stories</h2>
+      </div>
+      <div class="grid">
+        <article class="post-card" id="post-1">
+          <div class="post-image">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&q=80" alt="Laptop with code on screen">
+            <span class="post-category">Technology</span>
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span>March 12, 2026</span>
+              <span>·</span>
+              <span>5 min read</span>
+            </div>
+            <h3 class="post-title">Building Beautiful Interfaces with Modern CSS</h3>
+            <p class="post-excerpt">Explore the latest CSS features that are transforming how we build for the web — from container queries to scroll-driven animations.</p>
+            <a href="blog.html" class="read-more">Read More <span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <article class="post-card" id="post-2">
+          <div class="post-image">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=80" alt="Mountain landscape at sunrise">
+            <span class="post-category">Travel</span>
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span>March 10, 2026</span>
+              <span>·</span>
+              <span>6 min read</span>
+            </div>
+            <h3 class="post-title">Finding Inspiration in Remote Mountain Villages</h3>
+            <p class="post-excerpt">Sometimes the best ideas come from the most unexpected places. A journey through the untouched villages of the Himalayas.</p>
+            <a href="blog.html" class="read-more">Read More <span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <article class="post-card" id="post-3">
+          <div class="post-image">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500&q=80" alt="Colorful paint palette">
+            <span class="post-category">Design</span>
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span>March 8, 2026</span>
+              <span>·</span>
+              <span>4 min read</span>
+            </div>
+            <h3 class="post-title">Color Theory: A Designer's Secret Weapon</h3>
+            <p class="post-excerpt">Understanding color psychology can elevate your designs from good to unforgettable. Learn the principles that top designers swear by.</p>
+            <a href="blog.html" class="read-more">Read More <span class="arrow">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-card">
+        <div class="newsletter-content">
+          <span class="section-tag">Newsletter</span>
+          <h2 class="newsletter-title">Stay Inspired</h2>
+          <p class="newsletter-text">Join 10,000+ readers. Get the best stories delivered to your inbox every week — no spam, just pure inspiration.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Enter your email" class="newsletter-input" required id="email-input">
+            <button type="submit" class="btn btn-primary" id="subscribe-btn">Subscribe</button>
+          </form>
+        </div>
+        <div class="newsletter-decoration">
+          <div class="deco-circle deco-1"></div>
+          <div class="deco-circle deco-2"></div>
+          <div class="deco-circle deco-3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500&q=80" alt="Creative team working together">
+        <div class="about-image-overlay"></div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">About Us</span>
+        <h2 class="about-title">We Believe in the Power of Stories</h2>
+        <p class="about-text">Inkwell was born from a simple idea: that great stories have the power to change perspectives. Our team of passionate writers and designers craft content that sits at the crossroads of creativity and technology.</p>
+        <p class="about-text">Whether you're a designer seeking inspiration, a developer exploring new tools, or simply someone who loves a well-told story — you'll find something here for you.</p>
+        <div class="about-signatures">
+          <div class="signature">
+            <div class="signature-avatar">A</div>
+            <div>
+              <strong>Aria Chen</strong>
+              <span>Founder & Editor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-icon">✦</span> Inkwell</a>
+          <p class="footer-tagline">Stories that inspire, inform, and ignite curiosity.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="Instagram">◎</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#newsletter">Subscribe</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="blog.html">Technology</a></li>
+            <li><a href="blog.html">Design</a></li>
+            <li><a href="blog.html">Creativity</a></li>
+            <li><a href="blog.html">Travel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Inkwell. Crafted with care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
